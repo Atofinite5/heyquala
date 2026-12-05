@@ -365,6 +365,7 @@ if (!gotLock) {
 
   app.whenReady().then(() => {
     state = load();
+    save();
     registerIpc();
     buildMenu();
     createWindow();
