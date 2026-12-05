@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Quala koala mark">
+  <defs>
+    <linearGradient id="q-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FAE77"/>
+      <stop offset="1" stop-color="#2C7F52"/>
+    </linearGradient>
+    <linearGradient id="q-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FD6AE"/>
+      <stop offset="1" stop-color="#5FB586"/>
+    </linearGradient>
+  </defs>
+
+  <!-- squircle background -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#q-bg)"/>
+
+  <!-- eucalyptus leaf accent -->
+  <g transform="rotate(28 392 96)">
+    <ellipse cx="392" cy="96" rx="46" ry="20" fill="url(#q-leaf)" opacity="0.9"/>
+    <path d="M352 96 H432" stroke="#2C7F52" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- ears -->
+  <circle cx="150" cy="184" r="74" fill="#8E9FAA"/>
+  <circle cx="150" cy="184" r="42" fill="#E8C7C2"/>
+  <circle cx="362" cy="184" r="74" fill="#8E9FAA"/>
+  <circle cx="362" cy="184" r="42" fill="#E8C7C2"/>
+
+  <!-- head -->
+  <ellipse cx="256" cy="272" rx="146" ry="136" fill="#AEBDC6"/>
+  <!-- forehead fluff -->
+  <ellipse cx="256" cy="176" rx="70" ry="34" fill="#AEBDC6"/>
+
+  <!-- eyes -->
+  <circle cx="206" cy="252" r="15" fill="#2B333A"/>
+  <circle cx="306" cy="252" r="15" fill="#2B333A"/>
+  <circle cx="211" cy="247" r="5" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="311" cy="247" r="5" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- big koala nose -->
+  <ellipse cx="256" cy="308" rx="47" ry="37" fill="#2B333A"/>
+  <ellipse cx="242" cy="298" rx="12" ry="8" fill="#4A555E" opacity="0.7"/>
+
+  <!-- gentle smile -->
+  <path d="M256 346 q -16 20 -34 13" fill="none" stroke="#2B333A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M256 346 q 16 20 34 13" fill="none" stroke="#2B333A" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- cheeks -->
+  <ellipse cx="168" cy="316" rx="22" ry="14" fill="#E8C7C2" opacity="0.55"/>
+  <ellipse cx="344" cy="316" rx="22" ry="14" fill="#E8C7C2" opacity="0.55"/>
+</svg>

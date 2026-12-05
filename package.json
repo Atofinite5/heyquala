@@ -1,0 +1,18 @@
+{
+  "name": "quala",
+  "productName": "Quala",
+  "version": "0.1.0",
+  "description": "Quala — a koala-branded collaboration workspace. Built from scratch by Bhargav.",
+  "main": "main.js",
+  "author": "Bhargav",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . Quala --platform=darwin --arch=arm64 --out=release --overwrite --app-bundle-id=com.bhargav.quala --icon=build/icon.icns",
+    "dist": "npm run pack"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.1"
+  }
+}
